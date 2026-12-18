@@ -1,0 +1,38 @@
+/* Container for the navigation links */
+nav {
+  display: flex;
+  justify-content: center; /* Centers the links horizontally */
+  gap: 24px;
+  background-color: #ffffff;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Base style for all links inside your nav */
+nav a {
+  text-decoration: none;
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: #2c3e50;
+  text-transform: capitalize;
+  padding-bottom: 4px;
+  transition: color 0.2s ease;
+}
+
+/* Hover state when mouse rolls over a link */
+nav a:hover {
+  color: rgb(112, 165, 219);
+}
+
+/* Active state automatically applied by React Router's NavLink */
+nav a.active {
+  font-weight: 800;
+  color: rgb(112, 165, 219);
+  border-bottom: 2px solid rgb(112, 165, 219);
+}
+
+
+
+
+
